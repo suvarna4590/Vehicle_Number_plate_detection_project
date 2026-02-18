@@ -38,3 +38,5 @@ The project is deployed using a Streamlit web application where users can upload
 - Streamlit web interface
 - Real-time detection ready
 - Deployable on cloud
+#### Hugging face link:
+https://huggingface.co/spaces/chilukasuvarna4590/Vehicle_Number_plate_detection_project
